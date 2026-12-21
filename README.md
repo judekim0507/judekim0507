@@ -1,6 +1,6 @@
 # jude
 
-[judekim.com](https://judekim.com) · [twitter](https://x.com/imjudekim)
+[judekim.com](https://judekim.com) · [x](https://x.com/imjudekim)
 
 
 
